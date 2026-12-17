@@ -5196,8 +5196,134 @@ window.LALA_BASE = [
 "id_text": "mentega",
 "pron": "ментéга",
 "ru": "сливочное масло"
+},
+{
+"id": 876,
+"id_text": "Sampah hitam kehijauan di dalam air",
+"pron": "сáмпах хи́там кехиджауáн ди дáлам áир",
+"ru": "Черно-зелёный мусор в воде"
+},
+{
+"id": 877,
+"id_text": "sampah",
+"pron": "сáмпах",
+"ru": "мусор"
+},
+{
+"id": 878,
+"id_text": "hitam",
+"pron": "хи́там",
+"ru": "чёрный"
+},
+{
+"id": 879,
+"id_text": "kehijauan",
+"pron": "кехиджауáн",
+"ru": "зеленоватый"
+},
+{
+"id": 880,
+"id_text": "air",
+"pron": "áир",
+"ru": "вода"
+},
+{
+"id": 881,
+"id_text": "Lumut",
+"pron": "лýмут",
+"ru": "Мох, водоросли"
+},
+{
+"id": 882,
+"id_text": "Kepala shower perlu dibersihkan",
+"pron": "кéпала шáуэр пéрлу дибéрсихкан",
+"ru": "Нужно почистить лейки душа"
+},
+{
+"id": 883,
+"id_text": "dibersihkan",
+"pron": "дибéрсихкан",
+"ru": "почистить, очистить"
+},
+{
+"id": 884,
+"id_text": "Dua jam",
+"pron": "ду́а джáм",
+"ru": "2 часа"
+},
+{
+"id": 885,
+"id_text": "jam",
+"pron": "джáм",
+"ru": "час, часа"
+},
+{
+"id": 886,
+"id_text": "Tolong kirimkan foto ini kepada saya",
+"pron": "тóлонг киримкáн фóто и́ни кепáда сáя",
+"ru": "Пожалуйста, пошлите мне это фото"
+},
+{
+"id": 887,
+"id_text": "kirimkan",
+"pron": "киримкáн",
+"ru": "пошлите, отправьте"
+},
+{
+"id": 888,
+"id_text": "foto",
+"pron": "фóто",
+"ru": "фото"
+},
+{
+"id": 889,
+"id_text": "kepada",
+"pron": "кепáда",
+"ru": "кому-то, к"
+},
+{
+"id": 890,
+"id_text": "Foto sebelum, bak kotor",
+"pron": "фóто себелýм, бак кóтор",
+"ru": "Фото до, грязный бак"
+},
+{
+"id": 891,
+"id_text": "sebelum",
+"pron": "себелýм",
+"ru": "до"
+},
+{
+"id": 892,
+"id_text": "bak",
+"pron": "бак",
+"ru": "бак, резервуар"
+},
+{
+"id": 893,
+"id_text": "Saus perlu dibuat kental",
+"pron": "сáус пéрлу дибуáт кéнтал",
+"ru": "Надо сделать соус густым"
+},
+{
+"id": 894,
+"id_text": "saus",
+"pron": "сáус",
+"ru": "соус"
+},
+{
+"id": 895,
+"id_text": "dibuat",
+"pron": "дибуáт",
+"ru": "сделать"
+},
+{
+"id": 896,
+"id_text": "kental",
+"pron": "кéнтал",
+"ru": "густой, густым"
 }
 ];
-window.LALA_BASE_DATE = "2026-11-13";
-window.LALA_BASE_MAXID = 875;
-window.LALA_NEXT_ID = 876;  // самый большой выданный + 1; только растёт
+window.LALA_BASE_DATE = "2026-12-17";
+window.LALA_BASE_MAXID = 896;
+window.LALA_NEXT_ID = 897;  // самый большой выданный + 1; только растёт
