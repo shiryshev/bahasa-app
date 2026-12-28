@@ -12,9 +12,12 @@
 Раздел «## Удалено» содержит строки вида «#id · indonesian» — они не начинаются с «- »,
 поэтому build_base.py их игнорирует.
 """
-import re, sys, datetime
+import os, re, sys, datetime
 
-SRC  = "/Users/shiryshev/Documents/Obsidian/Home/10-Wiki/Languages/Bahasa/dictionary.md"
+# Путь к файлу-источнику (dictionary.md). На новом аккаунте укажите СВОЙ путь:
+#   либо правкой строки ниже, либо переменной окружения BAHASA_DICT_SRC.
+# Если источника пока нет — синхронизация не нужна, правьте app-dictionary.md напрямую.
+SRC  = os.environ.get("BAHASA_DICT_SRC", "")  # отдельного источника сейчас нет
 COPY = "app-dictionary.md"
 
 def record_lines(md):
@@ -50,6 +53,8 @@ def read_tombstones(path):
     return ids, texts
 
 def main():
+    if not SRC or not os.path.isfile(SRC):
+        sys.exit("Источника dictionary.md нет: правьте app-dictionary.md, затем python3 build_base.py")
     src = record_lines(open(SRC, encoding="utf-8").read())
     tomb_ids, tomb_texts = read_tombstones(COPY)
 
